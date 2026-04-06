@@ -1,0 +1,12 @@
+package ru.bershed332.android.kursach.core.data.dto.requests
+
+data class VacanciesSearchRequest(
+    val text: String,
+    val salary: String? = null,
+    val regionId: String? = null,
+    val industryId: String? = null,
+    val salaryFlag: Boolean? = null,
+    val currency: String? = null,
+    val perPage: Int = 20,
+    val page: Int? = null
+)
